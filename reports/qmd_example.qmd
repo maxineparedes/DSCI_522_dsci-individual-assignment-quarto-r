@@ -1,9 +1,14 @@
 ---
 title: "Historical Horse Population in Canada"
 author: "Tiffany Timbers, Jordan Bourak, Sky (Kehan) Sheng"
-format: html
 editor: source
-toc: true
+format:                        
+  html:
+    toc: true
+    toc-depth: 3
+  typst:
+    toc: true
+    toc-depth: 3
 bibliography: references.bib 
 ---
 
@@ -39,9 +44,10 @@ Suppose we were interested in looking in more closely at the province
 with the highest spread (in terms of standard deviation) of horse populations. 
 We present the standard deviations in Table 1.
 
-Table 1. Standard deviation of historical (1906-1972) horse populations for each Canadian province.
-
 ```{r}
+#| label: tbl-horse-sd
+#| tbl-cap: Standard deviation of historical (1906-1972) horse populations for each Canadian province.
+
 horses_sd_table <- read_csv("../results/horses_sd.csv")
 largest_sd <- horses_sd_table$Province[1]
 knitr::kable(horses_sd_table)

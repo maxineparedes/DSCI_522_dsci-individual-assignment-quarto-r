@@ -65,3 +65,5 @@ Additionally, note that in @tbl-horse-sd we consider the sample standard deviati
 In @fig-sd-plot we zoom in and look at the province of `{r} largest_sd`, which had the largest spread of values in terms of standard deviation.
 
 # References
+::: {#refs}
+:::
